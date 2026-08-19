@@ -1,0 +1,534 @@
+{
+  "topic": "Healthcare Communications & the MSP/MSO Partner Channel",
+  "generated_at": "2026-08-19T15:25:06.674037+00:00",
+  "window_days": 7,
+  "sources": {
+    "reddit": {
+      "items": [
+        {
+          "title": "I\u2019m so confused!",
+          "url": "https://www.reddit.com/r/JoinMochiHealth/comments/1vsotuz/im_so_confused/",
+          "score": 1,
+          "meta": "r/JoinMochiHealth \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Impressed with packaging and pricing for Sermorelin!",
+          "url": "https://www.reddit.com/r/Brightmeds/comments/1vsomty/impressed_with_packaging_and_pricing_for/",
+          "score": 1,
+          "meta": "r/Brightmeds \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Will AI change the healthcare? Justin Fulcher: Why AI Will Change Healthcare Access Forever.",
+          "url": "https://www.reddit.com/r/DigitalFront/comments/1vsojyo/will_ai_change_the_healthcare_justin_fulcher_why/",
+          "score": 1,
+          "meta": "r/DigitalFront \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Hi, I'm Elliot. New mod here: introduction, AMA, and a couple of possible peer offerings",
+          "url": "https://www.reddit.com/r/disability/comments/1vsoiig/hi_im_elliot_new_mod_here_introduction_ama_and_a/",
+          "score": 1,
+          "meta": "r/disability \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Complex and rare disease management",
+          "url": "https://www.reddit.com/r/ausdoctors/comments/1vsobtv/complex_and_rare_disease_management/",
+          "score": 1,
+          "meta": "r/ausdoctors \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "BrightMeds Sermorelin Deal ($79/mo) via Quaker/NewLife",
+          "url": "https://www.reddit.com/r/tirzdeals/comments/1vsne99/brightmeds_sermorelin_deal_79mo_via_quakernewlife/",
+          "score": 1,
+          "meta": "r/tirzdeals \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Best states for telehealth",
+          "url": "https://www.reddit.com/r/nursepractitioner/comments/1vsmztd/best_states_for_telehealth/",
+          "score": 1,
+          "meta": "r/nursepractitioner \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Built a free, real-time emergency triage simulator to practice clinical reasoning under monitor pressure. No multiple-choice questions or ads, just raw telemetry and state tracking.",
+          "url": "https://www.reddit.com/r/medicalstudent/comments/1vsmo5n/built_a_free_realtime_emergency_triage_simulator/",
+          "score": 1,
+          "meta": "r/medicalstudent \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Seeking advice",
+          "url": "https://www.reddit.com/r/migraine/comments/1vsm1g8/seeking_advice/",
+          "score": 1,
+          "meta": "r/migraine \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Participate in a Clinical Trial for Borderline Personality Disorder",
+          "url": "https://www.reddit.com/r/lexington/comments/1vsm0oz/participate_in_a_clinical_trial_for_borderline/",
+          "score": 1,
+          "meta": "r/lexington \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Participate in a UK Clinical Trial for Borderline Personality Disorder",
+          "url": "https://www.reddit.com/r/UniversityofKentucky/comments/1vslp2x/participate_in_a_uk_clinical_trial_for_borderline/",
+          "score": 1,
+          "meta": "r/UniversityofKentucky \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Participate in a clinical trial for borderline personality disorder",
+          "url": "https://www.reddit.com/r/Louisville/comments/1vslm70/participate_in_a_clinical_trial_for_borderline/",
+          "score": 1,
+          "meta": "r/Louisville \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Looking for a good nurse resume template? Here\u2019s an example + a few tips Resume Tips",
+          "url": "https://www.reddit.com/r/ResumeTips/comments/1vslk9l/looking_for_a_good_nurse_resume_template_heres_an/",
+          "score": 1,
+          "meta": "r/ResumeTips \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Hiring Virtual Assistant with GoHighLevel Experience - $5/hr + Commissions",
+          "url": "https://www.reddit.com/r/JobPH/comments/1vsldj0/hiring_virtual_assistant_with_gohighlevel/",
+          "score": 1,
+          "meta": "r/JobPH \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Hiring Virtual Assistant with GoHighLevel Experience - $5/hr + Commissions",
+          "url": "https://www.reddit.com/r/philippinesjobs/comments/1vsld34/hiring_virtual_assistant_with_gohighlevel/",
+          "score": 1,
+          "meta": "r/philippinesjobs \u00b7 1\u25b2 \u00b7 0 comments",
+          "ts": "2026-08-19"
+        }
+      ],
+      "error": null,
+      "label": "Reddit"
+    },
+    "hackernews": {
+      "label": "Hacker News",
+      "items": [
+        {
+          "title": "\"Sabotage\": Experts, lawmakers blast RFK Jr. for destroying healthcare research",
+          "url": "https://arstechnica.com/health/2026/08/sabotage-experts-lawmakers-blast-rfk-jr-for-destroying-healthcare-research/",
+          "score": 83,
+          "meta": "83 points \u00b7 18 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Definium says LSD-based pill reduces anxiety in late-stage study",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/definium-says-lsd-based-pill-reduces-anxiety-late-stage-study-2026-08-12/",
+          "score": 10,
+          "meta": "10 points \u00b7 0 comments",
+          "ts": "2026-08-14"
+        },
+        {
+          "title": "Google, Apple, Samsung integrating data from wearables into healthcare",
+          "url": "https://www.nytimes.com/2026/08/15/business/dealbook/wearables-healthcare.html",
+          "score": 6,
+          "meta": "6 points \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Study Finds Outdated Ideas About Antibiotics Are Common",
+          "url": "https://healthcare.utah.edu/newsroom/news/2026/08/always-finish-your-antibiotics-longer-better-outdated-ideas-about-antibiotics",
+          "score": 4,
+          "meta": "4 points \u00b7 0 comments",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "A bipartisan health care program worked in North Carolina",
+          "url": "https://www.statnews.com/2026/08/17/healthy-opportunities-pilots-hop-program-north-carolina-medicaid-social-services/",
+          "score": 2,
+          "meta": "2 points \u00b7 0 comments",
+          "ts": "2026-08-17"
+        },
+        {
+          "title": "Show HN: Health medical messaging with ER7 pipe-hat and Rust",
+          "url": "https://news.ycombinator.com/item?id=49318858",
+          "score": 2,
+          "meta": "2 points \u00b7 0 comments",
+          "ts": "2026-08-16"
+        },
+        {
+          "title": "Fmr OpenAI exec Fidji Simo discusses POTS battle and plan to cure it with AI",
+          "url": "https://finance.yahoo.com/healthcare/articles/exclusive-former-openai-exec-fidji-192343263.html",
+          "score": 2,
+          "meta": "2 points \u00b7 1 comments",
+          "ts": "2026-08-14"
+        },
+        {
+          "title": "Hospital Prepayment Requirements Add New Wrinkles to Patients' Financials",
+          "url": "https://kffhealthnews.org/health-care-costs/hospital-prepayment-requirements-upfront-patient-insurance-deductible/",
+          "score": 2,
+          "meta": "2 points \u00b7 0 comments",
+          "ts": "2026-08-13"
+        },
+        {
+          "title": "Healthcare Palantir Prototype",
+          "url": "https://tmg.marcokittel.de",
+          "score": 1,
+          "meta": "1 points \u00b7 1 comments",
+          "ts": "2026-08-15"
+        },
+        {
+          "title": "YC is betting on robotics and physical AI startups",
+          "url": "https://news.ycombinator.com/item?id=49360345",
+          "score": 1,
+          "meta": "1 points \u00b7 1 comments",
+          "ts": "2026-08-19"
+        }
+      ],
+      "error": null
+    },
+    "github": {
+      "label": "GitHub \u2014 top repos this week",
+      "items": [
+        {
+          "title": "Bala-murugan017/DentalBar_WhiteTooth_Pro_Website",
+          "url": "https://github.com/Bala-murugan017/DentalBar_WhiteTooth_Pro_Website",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 \ud83e\uddb7 Build and manage a professional website for dental practices, enhancing patient engagement and streamlining appointmen",
+          "ts": "2026-08-17"
+        },
+        {
+          "title": "api-evangelist/luma-health",
+          "url": "https://github.com/api-evangelist/luma-health",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 Luma Health is a United States patient-engagement (Patient Success) platform for healthcare provider organizations, head",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/nextgen",
+          "url": "https://github.com/api-evangelist/nextgen",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 NextGen Healthcare is a leading ambulatory care EHR and practice management platform providing REST and FHIR APIs for cl",
+          "ts": "2026-08-14"
+        },
+        {
+          "title": "api-evangelist/tebra",
+          "url": "https://github.com/api-evangelist/tebra",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 Tebra is a healthcare technology company providing an all-in-one operating system for independent medical practices - EH",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/updox",
+          "url": "https://github.com/api-evangelist/updox",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 Updox is a healthcare communication and patient engagement platform for in-person and virtual care, offering a single in",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/charmhealth",
+          "url": "https://github.com/api-evangelist/charmhealth",
+          "score": 1,
+          "meta": "\u2605 1 \u00b7 CharmHealth is a healthcare technology platform offering Electronic Health Records (EHR), Practice Management, Revenue C",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Om411/PETB",
+          "url": "https://github.com/Om411/PETB",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Patient Engagement & Triage Bot",
+          "ts": "2026-08-14"
+        },
+        {
+          "title": "cruxm-organic/mdrx-platform",
+          "url": "https://github.com/cruxm-organic/mdrx-platform",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 MDRx patient engagement platform, backend and frontend",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/patient-io",
+          "url": "https://github.com/api-evangelist/patient-io",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Patient IO (legal entity Filament Labs, Inc.) was an Austin, Texas care coordination and patient engagement platform fou",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "annemarieU/sensor-s",
+          "url": "https://github.com/annemarieU/sensor-s",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 The Effect of Using Wearables on Patient Engagement in Post\u2011Stroke Rehabilitation",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "Zyrille0214/NUFV_CARES-National-University-Fairview-Clinic-Appointment_Reservation_and-Engagement-System-",
+          "url": "https://github.com/Zyrille0214/NUFV_CARES-National-University-Fairview-Clinic-Appointment_Reservation_and-Engagement-System-",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 NUFV-CARES is an automated clinical management system designed to optimize patient scheduling and capacity management fo",
+          "ts": "2026-08-18"
+        },
+        {
+          "title": "api-evangelist/framewise-health",
+          "url": "https://github.com/api-evangelist/framewise-health",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Framewise Health is an AI-native patient engagement platform (Y Combinator, Spring 2026) that converts a patient's medic",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/phreesia",
+          "url": "https://github.com/api-evangelist/phreesia",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Phreesia is a patient intake, registration, scheduling, payments, and engagement platform for healthcare organizations, ",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/clearwave-intake",
+          "url": "https://github.com/api-evangelist/clearwave-intake",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Clearwave is a patient revenue-cycle and self-service engagement platform for healthcare practices, covering online sche",
+          "ts": "2026-08-19"
+        },
+        {
+          "title": "api-evangelist/force-therapeutics",
+          "url": "https://github.com/api-evangelist/force-therapeutics",
+          "score": 0,
+          "meta": "\u2605 0 \u00b7 Force Therapeutics is a healthcare technology company providing a digital patient-engagement and remote-monitoring platf",
+          "ts": "2026-08-19"
+        }
+      ],
+      "error": null
+    },
+    "github_trending": {
+      "label": "GitHub Trending (weekly)",
+      "items": [
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "score": 15812,
+          "meta": "+15,812 stars this week \u00b7 27 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop."
+        },
+        {
+          "title": "public-apis/public-apis",
+          "url": "https://github.com/public-apis/public-apis",
+          "score": 8646,
+          "meta": "+8,646 stars this week \u00b7 A collective list of free APIs"
+        },
+        {
+          "title": "harry0703/MoneyPrinterTurbo",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "score": 7294,
+          "meta": "+7,294 stars this week \u00b7 \u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow."
+        },
+        {
+          "title": "sponsors/semantica-agi",
+          "url": "https://github.com/sponsors/semantica-agi",
+          "score": 4304,
+          "meta": "+4,304 stars this week \u00b7 Graph-Native Infrastructure for Context and Accountable AI Systems"
+        },
+        {
+          "title": "cactus-compute/needle",
+          "url": "https://github.com/cactus-compute/needle",
+          "score": 3772,
+          "meta": "+3,772 stars this week \u00b7 14MB foundation model for tiny devices; phones, wearables, smart home, and robots."
+        },
+        {
+          "title": "sponsors/unslothai",
+          "url": "https://github.com/sponsors/unslothai",
+          "score": 3636,
+          "meta": "+3,636 stars this week \u00b7 Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX "
+        },
+        {
+          "title": "macro-inc/macro",
+          "url": "https://github.com/macro-inc/macro",
+          "score": 2627,
+          "meta": "+2,627 stars this week \u00b7 Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM \u2014 @-linked together with shared"
+        },
+        {
+          "title": "basecamp/omarchy",
+          "url": "https://github.com/basecamp/omarchy",
+          "score": 1802,
+          "meta": "+1,802 stars this week \u00b7 Beautiful, Modern &amp; Opinionated Linux"
+        },
+        {
+          "title": "sponsors/lightningpixel",
+          "url": "https://github.com/sponsors/lightningpixel",
+          "score": 1600,
+          "meta": "+1,600 stars this week \u00b7 Desktop app to generate 3D models from images or prompt using local AI \u2014 runs entirely on your GPU"
+        },
+        {
+          "title": "megadose/holehe",
+          "url": "https://github.com/megadose/holehe",
+          "score": 1568,
+          "meta": "+1,568 stars this week \u00b7 holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information "
+        },
+        {
+          "title": "sponsors/AlexsJones",
+          "url": "https://github.com/sponsors/AlexsJones",
+          "score": 1316,
+          "meta": "+1,316 stars this week \u00b7 Hundreds of models &amp; providers. One command to find what runs on your hardware."
+        },
+        {
+          "title": "CodebuffAI/freebuff",
+          "url": "https://github.com/CodebuffAI/freebuff",
+          "score": 1010,
+          "meta": "+1,010 stars this week \u00b7 The free coding agent"
+        },
+        {
+          "title": "volcengine/OpenViking",
+          "url": "https://github.com/volcengine/OpenViking",
+          "score": 985,
+          "meta": "+985 stars this week \u00b7 Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills."
+        },
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "score": 720,
+          "meta": "+720 stars this week \u00b7 LLM inference server with continuous batching &amp; SSD caching for Apple Silicon \u2014 managed from the macOS menu bar"
+        },
+        {
+          "title": "superradcompany/microsandbox",
+          "url": "https://github.com/superradcompany/microsandbox",
+          "score": 350,
+          "meta": "+350 stars this week \u00b7 \ud83e\uddf1 easy fast local-first microVM runtime and library"
+        }
+      ],
+      "error": null
+    },
+    "arxiv": {
+      "label": "arXiv \u2014 recent papers",
+      "items": [
+        {
+          "title": "The MuSe 2021 Multimodal Sentiment Analysis Challenge: Sentiment, Emotion, Physiological-Emotion, and Stress",
+          "url": "http://arxiv.org/abs/2104.07123v2",
+          "score": 0,
+          "meta": "2021-04-14 \u00b7 Lukas Stappen, Alice Baird, Lukas Christ",
+          "ts": "2021-04-14",
+          "abstract": "Multimodal Sentiment Analysis (MuSe) 2021 is a challenge focusing on the tasks of sentiment and emotion, as well as physiological-emotion and emotion-based stress recognition through more comprehensively integrating the audio-visual, language, and biological signal modalities. The purpose of MuSe 2021 is to bring together communities from different disciplines; mainly, the audio-visual emotion recognition community (signal-based), the sentiment analysis community (symbol-based), and the health informatics community. We present four distinct sub-challenges: MuSe-Wilder and MuSe-Stress which foc"
+        }
+      ],
+      "error": null
+    },
+    "polymarket": {
+      "label": "Polymarket",
+      "items": [
+        {
+          "title": "Enhanced ACA premium tax credits extended by January 31?",
+          "url": "https://polymarket.com/event/enhanced-aca-premium-tax-credits-extended-by-january-31",
+          "score": 117728,
+          "meta": "$117,729 volume"
+        },
+        {
+          "title": "What will Trump say during the Healthcare Affordability Event?",
+          "url": "https://polymarket.com/event/what-will-trump-say-during-the-healthcare-affordability-event",
+          "score": 44113,
+          "meta": "$44,113 volume"
+        }
+      ],
+      "error": null
+    },
+    "twitter": {
+      "label": "X / Twitter",
+      "items": [],
+      "error": "skipped \u2014 set TWITTERAPI_IO_KEY to enable"
+    },
+    "youtube": {
+      "label": "YouTube",
+      "items": [
+        {
+          "title": "Top 6 Communication Tactics in Healthcare",
+          "url": "https://www.youtube.com/watch?v=RackUlbll2s",
+          "score": 4306,
+          "meta": "AHealthcareZ - Healthcare Finance Explained \u00b7 4,306 views"
+        },
+        {
+          "title": "Hospitals Using Texts to Alleviate Anxiety",
+          "url": "https://www.youtube.com/watch?v=OXyfCfKOQ54",
+          "score": 3459,
+          "meta": "Associated Press \u00b7 3,459 views"
+        },
+        {
+          "title": "How Are AI Trends Transforming The Healthcare Industry? - SaaS News Digest #90",
+          "url": "https://www.youtube.com/watch?v=cqnYpwIlSW0",
+          "score": 3412,
+          "meta": "SaaS Talk Show \u00b7 3,412 views"
+        },
+        {
+          "title": "Medicare, Affordable Care Act Call Center Workers Speak Out Against Federal Tech Contractor Maximus",
+          "url": "https://www.youtube.com/watch?v=-vA6m3O3k-A",
+          "score": 2188,
+          "meta": "Roland S. Martin \u00b7 2,188 views"
+        },
+        {
+          "title": "60 Minutes+ on the mental health crisis facing medical workers in COVID pandemic",
+          "url": "https://www.youtube.com/watch?v=VKyY2srOV7k",
+          "score": 2104,
+          "meta": "CBS News \u00b7 2,104 views"
+        },
+        {
+          "title": "CharmConnect - Instant Messaging Platform for Medical Practice Communication",
+          "url": "https://www.youtube.com/watch?v=hnRthsF0hnE",
+          "score": 2080,
+          "meta": "CharmHealth \u00b7 2,080 views"
+        },
+        {
+          "title": "PerfectServe Unite: The Most Advanced Healthcare Scheduling and Communication Platform",
+          "url": "https://www.youtube.com/watch?v=kkZMU2KjJvw",
+          "score": 1756,
+          "meta": "PerfectServe \u00b7 1,756 views"
+        },
+        {
+          "title": "What to Consider Before Using Social Media in Healthcare",
+          "url": "https://www.youtube.com/watch?v=jyd3CVfpC-s",
+          "score": 1584,
+          "meta": "Etactics \u00b7 1,584 views"
+        },
+        {
+          "title": "#43 Social Media use for Digital Health Communications by Professor Atanas Atanasov",
+          "url": "https://www.youtube.com/watch?v=bHxtd7YUk6k",
+          "score": 1399,
+          "meta": "Healthcare Uncomplicated by Jo\u00e3o Bocas \u00b7 1,399 views"
+        },
+        {
+          "title": "Virginia Rep. Wexton uses AI voice model as medical condition affects her speech | NBC4 Washington",
+          "url": "https://www.youtube.com/watch?v=hCRTiG0eB8s",
+          "score": 853,
+          "meta": "NBC4 Washington \u00b7 853 views"
+        },
+        {
+          "title": "Staying Connected with Cisco Webex, Taleka and Citrus Solutions as featured on ABC",
+          "url": "https://www.youtube.com/watch?v=Hke4AFkKmNI",
+          "score": 455,
+          "meta": "Cisco Australia and New Zealand \u00b7 455 views"
+        },
+        {
+          "title": "Working effectively in healthcare communications: Turning stress into a force for good",
+          "url": "https://www.youtube.com/watch?v=-ghZBOys0-w",
+          "score": 435,
+          "meta": "NetworkPharma \u00b7 435 views"
+        },
+        {
+          "title": "Trying to bridge communication gap to improve health care",
+          "url": "https://www.youtube.com/watch?v=Ta9w9DynlzA",
+          "score": 421,
+          "meta": "NJ Spotlight News \u00b7 421 views"
+        },
+        {
+          "title": "Connecting capabilities in healthcare communications",
+          "url": "https://www.youtube.com/watch?v=_NZ2xaLDbSE",
+          "score": 397,
+          "meta": "NetworkPharma \u00b7 397 views"
+        },
+        {
+          "title": "Halo Health Puts Its AWS-Powered Communication Platform in the Hands of Care Providers",
+          "url": "https://www.youtube.com/watch?v=GptFO1UA7uE",
+          "score": 379,
+          "meta": "AWS Events \u00b7 379 views"
+        }
+      ],
+      "error": null
+    }
+  }
+}

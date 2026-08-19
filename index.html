@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spruce Partnerships Intel — Healthcare Comms Signals</title>
+<style>
+  :root {
+    --bg: #f8f9fa; --card: #ffffff; --ink: #202124; --muted: #5f6368;
+    --faint: #80868b; --border: #dadce0; --accent: #1a73e8; --accent-soft: #e8f0fe;
+    --warn: #ea8600; --warn-bg: #fef7e0;
+    --c-hackernews: #b57516; --c-twitter: #3268c0; --c-reddit: #a02a4e;
+    --c-polymarket: #1795b5; --c-youtube: #c04a9a; --c-arxiv: #156d3c;
+    --c-github: #6d4fc0; --c-github_trending: #6d4fc0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17181b; --card: #202124; --ink: #e8eaed; --muted: #9aa0a6;
+      --faint: #757a80; --border: #3c4043; --accent: #8ab4f8; --accent-soft: #1f3049;
+      --warn: #fdd663; --warn-bg: #33290f;
+      --c-hackernews: #bf8127; --c-twitter: #5a8fd6; --c-reddit: #c4385a;
+      --c-polymarket: #35a2c0; --c-youtube: #b44a9e; --c-arxiv: #46ad55;
+      --c-github: #9a7fe0; --c-github_trending: #9a7fe0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, "SF Pro Text", "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin: 0 0 22px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .card h2 { margin: 0 0 10px; font-size: 11.5px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+  /* hero */
+  .hero { padding: 22px 24px; margin-bottom: 16px; }
+  .hero .headline { font-size: 21px; font-weight: 700; letter-spacing: -.015em; line-height: 1.3; color: var(--accent); margin: 0 0 12px; text-wrap: balance; }
+  .hero p { font-size: 14px; line-height: 1.6; margin: 8px 0 0; max-width: 78ch; }
+  .meansgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
+  @media (max-width: 760px) { .meansgrid { grid-template-columns: 1fr; } }
+  .mean { display: flex; gap: 10px; }
+  .mean .num { color: var(--accent); font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .mean b { display: block; font-size: 13.5px; font-weight: 650; margin-bottom: 2px; }
+  .mean span { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+
+  /* stats row */
+  .stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  @media (max-width: 860px) { .stats { grid-template-columns: 1fr; } }
+  .hbar { display: grid; grid-template-columns: minmax(90px, auto) 1fr 30px; gap: 8px; align-items: center; margin-bottom: 7px; font-size: 12.5px; }
+  .hbar .track { height: 8px; border-radius: 4px; background: var(--accent-soft); overflow: hidden; }
+  .hbar .fill { height: 100%; border-radius: 4px; background: var(--accent); }
+  .hbar .v { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .donutrow { display: flex; gap: 16px; align-items: center; }
+  .legend { font-size: 12.5px; display: flex; flex-direction: column; gap: 5px; }
+  .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+  .legend .v { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 5px; }
+
+  /* activity */
+  .activity { margin-bottom: 18px; }
+  .bars { display: flex; gap: 10px; align-items: flex-end; height: 110px; padding-top: 8px; }
+  .bcol { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
+  .bar { width: 70%; max-width: 46px; background: linear-gradient(to top, var(--accent), color-mix(in oklab, var(--accent), var(--card) 35%)); border-radius: 4px 4px 0 0; min-height: 2px; }
+  .bar.zero { background: var(--border); height: 2px !important; }
+  .blabel { font-size: 11px; color: var(--faint); font-variant-numeric: tabular-nums; text-align: center; line-height: 1.3; }
+  .blabel b { display: block; color: var(--muted); font-weight: 600; }
+
+  /* signals feed */
+  .feedwrap { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 860px) { .feedwrap { grid-template-columns: 1fr; } }
+  .feedhead { display: flex; justify-content: space-between; align-items: baseline; margin: 26px 0 10px; }
+  .feedhead h2 { font-size: 18px; font-weight: 700; margin: 0; }
+  .feedhead .n { font-size: 12px; color: var(--faint); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .chip { border: 1px solid var(--border); background: var(--card); color: var(--muted); border-radius: 99px; padding: 4px 12px; font-size: 12.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: var(--card); }
+  .chip i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .chip.active i { outline: 2px solid var(--card); outline-offset: -1px; }
+  .signal { padding: 13px 15px; margin-bottom: 10px; }
+  .signal .top { display: flex; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); margin-bottom: 5px; flex-wrap: wrap; }
+  .signal .top i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .signal .theme { background: var(--accent-soft); color: var(--accent); border-radius: 5px; padding: 1px 7px; font-weight: 600; }
+  .signal .rank { margin-left: auto; color: var(--faint); font-variant-numeric: tabular-nums; }
+  .signal a { color: var(--ink); text-decoration: none; font-weight: 620; font-size: 14.5px; line-height: 1.35; }
+  .signal a:hover { color: var(--accent); }
+  .why { display: flex; gap: 7px; margin-top: 6px; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+  .why b { color: var(--accent); font-size: 10px; letter-spacing: .08em; font-weight: 700; white-space: nowrap; padding-top: 2px; }
+  .signal .meta { margin-top: 5px; font-size: 11.5px; color: var(--faint); }
+  /* prediction sidebar */
+  .pm { padding: 13px 15px; margin-bottom: 10px; }
+  .pm .q { font-size: 13px; font-weight: 600; line-height: 1.35; }
+  .pm .q a { color: var(--ink); text-decoration: none; }
+  .pm .q a:hover { color: var(--accent); }
+  .pm .odds { display: flex; justify-content: space-between; font-size: 12.5px; margin-top: 7px; font-variant-numeric: tabular-nums; }
+  .pm .yes { color: var(--c-arxiv); font-weight: 650; }
+  .pm .vol { color: var(--faint); }
+  .pm .track { height: 6px; border-radius: 3px; background: var(--border); margin-top: 6px; overflow: hidden; }
+  .pm .fill { height: 100%; background: var(--c-arxiv); }
+
+  /* source cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; margin-top: 26px; }
+  .src h2 { margin: 0 0 4px; font-size: 14px; font-weight: 650; display: flex; justify-content: space-between; align-items: baseline; text-transform: none; letter-spacing: 0; color: var(--ink); }
+  .src h2 .n { font-size: 11px; color: var(--faint); font-weight: 500; }
+  .srcnote { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.45; border-left: 2px solid var(--accent); padding-left: 8px; }
+  .src ol { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .src li { display: flex; gap: 8px; align-items: baseline; font-size: 13px; line-height: 1.35; }
+  .ranknum { color: var(--faint); font-size: 11px; min-width: 16px; text-align: right; font-variant-numeric: tabular-nums; }
+  .src a { color: var(--ink); text-decoration: none; font-weight: 550; }
+  .src a:hover { color: var(--accent); }
+  .meta { display: block; color: var(--muted); font-size: 11.5px; margin-top: 1px; }
+  .eli5 { display: block; color: var(--accent); font-size: 11.5px; margin-top: 2px; font-style: italic; }
+  .err { margin-top: 10px; font-size: 12px; color: var(--warn); background: var(--warn-bg); border-radius: 8px; padding: 8px 10px; }
+  .footer { margin-top: 32px; font-size: 12px; color: var(--faint); }
+  code { background: var(--accent-soft); color: var(--accent); padding: 1px 6px; border-radius: 5px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Healthcare Comms · Attention Signals · Past <span id="win">7</span> Days</p>
+  <h1 id="topic">Loading…</h1>
+  <p class="sub" id="meta"></p>
+
+  <div class="card hero" id="hero" hidden>
+    <p class="headline" id="headline"></p>
+    <div id="pulse"></div>
+    <div class="meansgrid" id="means"></div>
+  </div>
+
+  <div class="stats" id="stats" hidden>
+    <div class="card"><h2>Themes driving the week</h2><div id="themes"></div></div>
+    <div class="card"><h2>Signal by source</h2><div class="donutrow"><svg id="donut" width="130" height="130" viewBox="0 0 42 42" role="img" aria-label="items per source"></svg><div class="legend" id="dlegend"></div></div></div>
+    <div class="card"><h2>Share of voice</h2><div id="sov"></div></div>
+  </div>
+
+  <div class="card activity" id="activitycard" hidden><h2>Activity · last 7 days</h2><div class="bars" id="bars"></div></div>
+
+  <div class="feedhead"><h2>The signals</h2><span class="n" id="feedcount"></span></div>
+  <div class="chips" id="chips"></div>
+  <div class="feedwrap">
+    <div id="feed"></div>
+    <div id="side"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="footer">Refresh: <code>python3 collect.py && python3 digest.py</code> · topic in <code>config.py</code> · independent research dashboard by Michael "Koji" Mabeza, not affiliated with Spruce Health · built with Claude Code</p>
+</div>
+<script>
+  const esc = s => { const d = document.createElement('span'); d.textContent = s || ''; return d.innerHTML; };
+  const srcColor = k => `var(--c-${k}, var(--accent))`;
+  let NOTES = {}, SRCNOTES = {}, THEMES = {}, IRRELEVANT = new Set(), G = null;
+
+  Promise.all([
+    fetch('data/data.json').then(r => r.json()),
+    fetch('data/digest.json').then(r => r.ok ? r.json() : null).catch(() => null),
+  ]).then(([d, g]) => { G = g; render(d, g); });
+
+  function render(d, g) {
+    document.getElementById('topic').textContent = d.topic;
+    document.getElementById('win').textContent = d.window_days;
+    const total = Object.values(d.sources).reduce((a, s) => a + s.items.length, 0);
+    const live = Object.values(d.sources).filter(s => !s.error).length;
+    document.getElementById('meta').textContent =
+      `${total} items · ${live} sources live · generated ${new Date(d.generated_at).toLocaleString()}`;
+
+    if (g) {
+      NOTES = Object.assign({}, g.arxiv_eli5 || {}, g.item_notes || {});
+      SRCNOTES = g.source_notes || {};
+      THEMES = g.item_themes || {};
+      IRRELEVANT = new Set(g.irrelevant || []);
+      // defense in depth: drop any stray not-relevant notes
+      for (const [u, n] of Object.entries(NOTES)) if (/^(not relevant|no relevance|irrelevant|skip)\b/i.test(n)) { delete NOTES[u]; IRRELEVANT.add(u); }
+      // hero
+      document.getElementById('hero').hidden = false;
+      document.getElementById('headline').textContent = g.pulse_headline || '';
+      document.getElementById('pulse').innerHTML = (g.pulse_check || '').split(/\n\n+/).map(p => `<p>${esc(p)}</p>`).join('');
+      document.getElementById('means').innerHTML = (g.domain_relevance || []).map((b, i) => {
+        const t = typeof b === 'string' ? {title: '', body: b} : b;
+        return `<div class="mean"><span class="num">0${i + 1}</span><div>${t.title ? `<b>${esc(t.title)}</b>` : ''}<span>${esc(t.body)}</span></div></div>`;
+      }).join('');
+      // themes
+      const tc = {};
+      Object.values(THEMES).forEach(t => tc[t] = (tc[t] || 0) + 1);
+      const tmax = Math.max(1, ...Object.values(tc));
+      document.getElementById('themes').innerHTML = Object.entries(tc).sort((a, b) => b[1] - a[1]).slice(0, 6)
+        .map(([t, n]) => `<div class="hbar"><span>${esc(t)}</span><div class="track"><div class="fill" style="width:${n / tmax * 100}%"></div></div><span class="v">${n}</span></div>`).join('');
+      // share of voice
+      const sov = Object.entries(g.share_of_voice || {});
+      const smax = Math.max(1, ...sov.map(x => x[1]));
+      document.getElementById('sov').innerHTML = sov.slice(0, 6)
+        .map(([c, n]) => `<div class="hbar"><span>${esc(c)}</span><div class="track"><div class="fill" style="width:${n / smax * 100}%"></div></div><span class="v">${n}</span></div>`).join('');
+      document.getElementById('stats').hidden = false;
+    }
+
+    // donut (ordered so validated-adjacent hues sit apart)
+    const order = ['hackernews', 'twitter', 'reddit', 'polymarket', 'youtube', 'arxiv', 'github', 'github_trending'];
+    const counts = order.filter(k => d.sources[k] && d.sources[k].items.length)
+      .map(k => ({k, label: d.sources[k].label.split(' — ')[0], n: d.sources[k].items.length}));
+    const totalN = counts.reduce((a, c) => a + c.n, 0);
+    let off = 25; // start at 12 o'clock
+    const svg = document.getElementById('donut');
+    svg.innerHTML = `<circle cx="21" cy="21" r="15.9" fill="none" stroke="var(--border)" stroke-width="5"></circle>` +
+      counts.map(c => {
+        const frac = c.n / totalN * 100;
+        const seg = `<circle cx="21" cy="21" r="15.9" fill="none" stroke="${srcColor(c.k)}" stroke-width="5"
+          stroke-dasharray="${Math.max(0, frac - 1.2)} ${100 - frac + 1.2}" stroke-dashoffset="${off}"></circle>`;
+        off -= frac;
+        return seg;
+      }).join('') +
+      `<text x="21" y="20" text-anchor="middle" font-size="7" font-weight="700" fill="var(--ink)">${totalN}</text>
+       <text x="21" y="27" text-anchor="middle" font-size="3.2" fill="var(--faint)">SIGNALS</text>`;
+    document.getElementById('dlegend').innerHTML = counts.map(c =>
+      `<span><i style="background:${srcColor(c.k)}"></i>${esc(c.label)}<span class="v">${c.n}</span></span>`).join('');
+
+    // activity: items per day, last 7 days (dated items only)
+    const days = [];
+    for (let i = 6; i >= 0; i--) {
+      const dt = new Date(Date.now() - i * 864e5);
+      days.push({iso: dt.toISOString().slice(0, 10), dow: dt.toLocaleDateString(undefined, {weekday: 'short'}), n: 0});
+    }
+    let dated = 0;
+    Object.values(d.sources).forEach(s => s.items.forEach(it => {
+      if (!it.ts) return;
+      const day = days.find(x => x.iso === it.ts);
+      if (day) { day.n++; dated++; }
+    }));
+    if (dated > 4) {
+      const dmax = Math.max(1, ...days.map(x => x.n));
+      document.getElementById('bars').innerHTML = days.map(x =>
+        `<div class="bcol"><div class="bar ${x.n ? '' : 'zero'}" style="height:${x.n / dmax * 100}%" title="${x.iso}: ${x.n} items"></div>
+         <div class="blabel"><b>${x.n}</b>${x.dow}</div></div>`).join('');
+      document.getElementById('activitycard').hidden = false;
+    }
+
+    // unified signal feed (normalized rank within source), polymarket → sidebar
+    const feedItems = [];
+    for (const [k, s] of Object.entries(d.sources)) {
+      if (k === 'polymarket') continue;
+      const max = Math.max(1, ...s.items.map(i => i.score));
+      s.items.forEach(it => { if (!IRRELEVANT.has(it.url)) feedItems.push({...it, src: k, label: s.label.split(' — ')[0], norm: it.score / max}); });
+    }
+    feedItems.sort((a, b) => b.norm - a.norm);
+    const chipsEl = document.getElementById('chips');
+    const srcKeys = [...new Set(feedItems.map(i => i.src))];
+    let activeFilter = 'all';
+    function drawChips() {
+      chipsEl.innerHTML = [`<button class="chip ${activeFilter === 'all' ? 'active' : ''}" data-f="all">All ${feedItems.length}</button>`]
+        .concat(srcKeys.map(k => {
+          const n = feedItems.filter(i => i.src === k).length;
+          const lb = d.sources[k].label.split(' — ')[0];
+          return `<button class="chip ${activeFilter === k ? 'active' : ''}" data-f="${k}"><i style="background:${srcColor(k)}"></i>${esc(lb)} ${n}</button>`;
+        })).join('');
+    }
+    function drawFeed() {
+      const shown = feedItems.filter(i => activeFilter === 'all' || i.src === activeFilter).slice(0, 40);
+      document.getElementById('feed').innerHTML = shown.map((it, i) => `
+        <div class="card signal">
+          <div class="top"><i style="background:${srcColor(it.src)}"></i>${esc(it.label)}
+            ${THEMES[it.url] ? `<span class="theme">${esc(THEMES[it.url])}</span>` : ''}
+            <span class="rank">#${i + 1}</span></div>
+          <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+          ${NOTES[it.url] ? `<div class="why"><b>WHY IT MATTERS</b><span>${esc(NOTES[it.url])}</span></div>` : ''}
+          <div class="meta">${esc(it.meta)}</div>
+        </div>`).join('');
+      document.getElementById('feedcount').textContent = `${shown.length} shown · ranked by engagement (normalized per source)`;
+    }
+    chipsEl.addEventListener('click', e => {
+      const b = e.target.closest('[data-f]');
+      if (!b) return;
+      activeFilter = b.dataset.f;
+      drawChips(); drawFeed();
+    });
+    drawChips(); drawFeed();
+
+    // prediction markets sidebar
+    const pm = d.sources.polymarket;
+    if (pm && pm.items.length) {
+      document.getElementById('side').innerHTML = `<div class="card" style="margin-bottom:10px"><h2 style="margin:0;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Prediction markets · Polymarket</h2></div>` +
+        pm.items.slice(0, 8).map(it => {
+          const m = /(\d+)% implied/.exec(it.meta);
+          const yes = m ? +m[1] : null;
+          const vol = (it.meta.match(/\$[\d,]+ volume/) || [''])[0];
+          return `<div class="card pm">
+            <div class="q"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+            ${yes !== null ? `<div class="odds"><span class="yes">${yes}% Yes</span><span>${100 - yes}% No</span></div>
+            <div class="track"><div class="fill" style="width:${yes}%"></div></div>` : ''}
+            <div class="odds"><span class="vol">${esc(vol)}</span></div>
+            ${NOTES[it.url] ? `<div class="why" style="margin-top:6px"><span>${esc(NOTES[it.url])}</span></div>` : ''}
+          </div>`;
+        }).join('');
+    }
+
+    // per-source cards
+    const grid = document.getElementById('grid');
+    for (const [key, s] of Object.entries(d.sources)) {
+      const card = document.createElement('div');
+      card.className = 'card src';
+      let html = `<h2><span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${srcColor(key)};margin-right:7px"></i>${esc(s.label)}</span> <span class="n">${s.items.length}</span></h2>`;
+      if (SRCNOTES[key]) html += `<p class="srcnote">${esc(SRCNOTES[key])}</p>`;
+      if (s.error) html += `<div class="err">${esc(s.error)}</div>`;
+      if (s.items.length) {
+        html += '<ol>' + s.items.map((it, i) =>
+          `<li><span class="ranknum">${i + 1}</span><div>
+             <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+             <span class="meta">${esc(it.meta)}</span>
+             ${NOTES[it.url] ? `<span class="eli5">${esc(NOTES[it.url])}</span>` : ''}
+           </div></li>`).join('') + '</ol>';
+      }
+      card.innerHTML = html;
+      grid.appendChild(card);
+    }
+  }
+</script>
+</body>
+</html>
