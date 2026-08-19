@@ -1,0 +1,44 @@
+name: Refresh dashboard
+
+on:
+  schedule:
+    - cron: "57 13 * * *" # daily, 13:57 UTC (6:57am PT)
+  workflow_dispatch:
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Vercel project identifiers (not secrets); token stays in repo secrets
+      VERCEL_ORG_ID: team_RLz1xnlzxb3FJkaE45fWXj8e
+      VERCEL_PROJECT_ID: prj_pUoD2hzsk3JVYum550kon0hBiMHK
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install yt-dlp (YouTube source)
+        run: pip install yt-dlp
+
+      - name: Collect signals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
+        run: python3 collect.py
+
+      - name: LLM digest
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 digest.py
+
+      - name: Deploy to Vercel
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: npx vercel deploy --prod --yes --token "$VERCEL_TOKEN"
